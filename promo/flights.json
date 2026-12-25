@@ -1,0 +1,170 @@
+{
+ "to_pagoda": {
+  "air": -46,
+  "fwd": 1.35,
+  "refA": 400,
+  "nearA": 150,
+  "shift": -10,
+  "refB": 200,
+  "nearB": 150
+ },
+ "under": {
+  "24": [
+   -24.6,
+   68.3,
+   -47.3
+  ],
+  "25": [
+   -75.6,
+   27.1,
+   72.5
+  ],
+  "26": [
+   93.5,
+   26.9,
+   42.2
+  ],
+  "27": [
+   -5.2,
+   24.5,
+   13.7
+  ]
+ },
+ "back": {
+  "air": -44,
+  "fwd": 0,
+  "refA": 60,
+  "nearA": 150,
+  "shift": 0,
+  "refB": 400,
+  "nearB": 150
+ },
+ "to_kame": {
+  "T": 3,
+  "air": -46,
+  "fwd": 1.35,
+  "refA": 400,
+  "nearA": 150,
+  "shift": 20,
+  "refB": 200,
+  "nearB": 150
+ },
+ "to_london": {
+  "air": -46,
+  "fwd": 2,
+  "refA": 400,
+  "nearA": 150,
+  "shift": 50,
+  "refB": 130,
+  "nearB": 150,
+  "cut": -10
+ },
+ "to_danchi": {
+  "air": -46,
+  "fwd": 2.6,
+  "refA": 200,
+  "nearA": 150,
+  "shift": 0,
+  "refB": 200,
+  "nearB": 150
+ },
+ "to_hai": {
+  "air": -73,
+  "fwd": 1.6,
+  "refA": 400,
+  "nearA": 150,
+  "shift": 0,
+  "refB": 60,
+  "nearB": 150
+ },
+ "to_neon": {
+  "T": 2.7,
+  "air": -46,
+  "fwd": 1.7,
+  "refA": 300,
+  "soft": 0.22,
+  "shift": 0,
+  "refB": 130,
+  "down": 0.4
+ },
+ "to_cbd": {
+  "T": 3.1,
+  "air": -46,
+  "fwd": 1.15,
+  "refA": 300,
+  "soft": 0.22,
+  "shift": 0,
+  "refB": 230,
+  "down": 0.4
+ },
+ "to_denki": {
+  "T": 2.9,
+  "air": -46,
+  "fwd": 1.7,
+  "refA": 300,
+  "soft": 0.22,
+  "shift": 0,
+  "refB": 230,
+  "down": 0.4
+ },
+ "to_sakaya": {
+  "T": 3.4,
+  "air": -46,
+  "fwd": 1.7,
+  "refA": 300,
+  "soft": 0.22,
+  "shift": 45,
+  "refB": 230,
+  "down": 0.4
+ },
+ "to_arcade": {
+  "air": -66,
+  "fwd": 2.6,
+  "refA": 200,
+  "nearA": 150,
+  "shift": 0,
+  "refB": 90,
+  "nearB": 150,
+  "T": 2.6
+ },
+ "to_kamon": {
+  "T": 3,
+  "air": -73,
+  "fwd": 1.6,
+  "refA": 60,
+  "nearA": 260,
+  "shift": 0,
+  "refB": 130,
+  "nearB": 150
+ },
+ "to_kura": {
+  "T": 3,
+  "air": -56,
+  "fwd": 1.15,
+  "refA": 300,
+  "soft": 0.22,
+  "shift": 0,
+  "refB": 75,
+  "down": 0.4
+ },
+ "to_onsen": {
+  "air": -55,
+  "fwd": 1.35,
+  "refA": 200,
+  "nearA": 150,
+  "shift": -20,
+  "refB": 230,
+  "nearB": 420,
+  "T": 3.2
+ },
+ "to_skyline": {
+  "T": 3,
+  "air": -20,
+  "fwd": 1.15,
+  "refA": 300,
+  "soft": 0.22,
+  "shift": 0,
+  "refB": 230,
+  "down": 0.4
+ }
+}

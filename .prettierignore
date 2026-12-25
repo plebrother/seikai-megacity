@@ -1,0 +1,12 @@
+# written by programs
+src/buildings/lodfit.js
+package-lock.json
+build
+public
+release
+shots
+node_modules
+# prose and data keep the form they were written in
+*.md
+*.json
+!package.json

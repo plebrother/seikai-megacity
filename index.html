@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>霁海都 SEIKAI</title>
+    <meta name="description" content="霁海都：在浏览器里飞越一座 48 × 48 公里的动画风海滨都市" />
+    <meta name="theme-color" content="#6fb7f2" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234fa3ea'/%3E%3Cpath d='M5 23V14h5v9M12 23V7h7v16M21 23V11h6v12' fill='%23fff'/%3E%3Cpath d='M0 23h32v9H0z' fill='%231f5fb4'/%3E%3C/svg%3E"
+    />
+    <style>
+      html,body{margin:0;height:100%;overflow:hidden;background:#bfe3fb;font-family:"Microsoft YaHei UI","PingFang SC",sans-serif}canvas{display:block;touch-action:none}
+      #boot{position:fixed;inset:0;display:grid;place-items:center;color:#1f4470;background:linear-gradient(#66b2f1,#bfe2fa 58%,#e8f6ff 74%);transition:opacity .6s;z-index:50;user-select:none}
+      #boot svg{position:absolute;left:0;bottom:0;width:100%;height:46%}.bt{position:relative;width:min(340px,calc(100vw - 56px));text-align:center;margin-bottom:24vh}.bt h1{margin:0;font-size:clamp(38px,9vw,58px);font-weight:700;letter-spacing:.12em;text-indent:.12em;color:#fff;text-shadow:0 2px 14px rgba(26,84,160,.45)}.bt small{display:block;margin:2px 0 26px;font-size:15px;font-weight:600;letter-spacing:.5em;text-indent:.5em;color:#1d4f8f}
+      .bl{height:6px;border-radius:3px;background:rgba(255,255,255,.65);overflow:hidden}#bootbar{height:100%;border-radius:3px;background:#1d63cf;transform:scaleX(0);transform-origin:0 50%;transition:transform .14s linear}.bi{display:flex;justify-content:space-between;gap:16px;margin-top:10px;font-size:14px;font-weight:600;text-align:left}#bootpc{font-variant-numeric:tabular-nums}.failed .bl,.failed #bootpc{visibility:hidden}
+    </style>
+    <link rel="stylesheet" href="/src/ui/ui.css" />
+    <script type="importmap">
+      {"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}
+    </script>
+  </head>
+  <body>
+    <canvas id="c"></canvas>
+    <div id="ui"></div>
+    <div id="boot" role="progressbar" aria-label="载入进度" aria-valuemin="0" aria-valuemax="100">
+      <svg viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <path fill="#a9d3f3" d="M0 262 180 214l120 20 170-66 190 62 160-34 190 46 190-30v210H0z" />
+        <path
+          fill="#86bdec"
+          d="M0 420V268h40v-34h48v46h30v-70h44v58h26v-90h52v104h28v-54h40v36h34V160h58v116h22v-64h48v48h30V130h50v142h26v-88h60v70h26v-46h42v74h30v-112h54v96h28v-58h46v72h26V190h52v88h30v-40h40v30h40v-64h50v46h34v-82h56v100h30v152z"
+        />
+        <path
+          fill="#fff"
+          fill-opacity=".85"
+          d="M0 420V318h64v-42h58v52h34v-24h72v30h40v-76h62v70h44v-34h66v44h38v-92h56v80h52v-30h74v42h36v-68h60v58h48v-38h70v52h40v-80h58v66h44v-28h84v-46h46v30h34v-58h52v74h12v84z"
+        />
+        <path fill="#e5522f" d="m596 300 16-150 4-52 4 52 16 150h-11l-9-62-9 62z" />
+        <path fill="#3f97e6" d="M0 356q150-14 300 0t300 0 300 0 300 0v64H0z" />
+        <path fill="#66b2f1" d="M0 384q100-9 200 0t200 0 200 0 200 0 200 0 200 0v36H0z" />
+      </svg>
+      <div class="bt">
+        <h1>霁海都</h1>
+        <small>SEIKAI</small>
+        <div class="bl"><div id="bootbar"></div></div>
+        <div class="bi"><span id="bootmsg">霁海都 载入中…</span><span id="bootpc">0%</span></div>
+      </div>
+    </div>
+    <script type="module" src="/src/ui/boot.js"></script>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
